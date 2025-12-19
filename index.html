@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Library Management System</h1>
+
+    <div class="input-section">
+        <input type="number" id="bookId" placeholder="Enter Book ID">
+        <div class="buttons">
+            <button onclick="issueBook()">Issue Book</button>
+            <button onclick="returnBook()">Return Book</button>
+            <button onclick="showBooks()">Show Book Details</button>
+            <button onclick="showTotalIssued()">Total Issued</button>
+        </div>
+    </div>
+
+    <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
